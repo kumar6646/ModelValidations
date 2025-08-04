@@ -1,0 +1,42 @@
+﻿@model ModelValidations.Models.StudentModel
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>Create</title>
+</head>
+<body>
+    <div> 
+        @using(Html.BeginForm())
+            {
+                <div>
+                    @Html.LabelFor(m=>m.Name)
+                    @Html.TextBoxFor(m=>m.Name)
+                    @Html.ValidationMessageFor(m=>m.Name)
+                </div>
+                <div>
+                    @Html.LabelFor(m=>m.Age)
+                    @Html.TextBoxFor(m=>m.Age)
+                    @Html.ValidationMessageFor(m=>m.Age)    
+
+                </div>
+                <div>
+                    @Html.LabelFor(m=>m.Email)
+                    @Html.TextBoxFor(m=>m.Email)
+                    @Html.ValidationMessageFor(m=>m.Email)
+                </div>
+                <div>
+                    @Html.LabelFor(m=>m.ConfirmEmail)
+                    @Html.TextBoxFor(m=>m.ConfirmEmail)
+                    @Html.ValidationMessageFor(m=>m.ConfirmEmail)
+                </div>
+                <button type="submit">Submit</button>
+            }
+    </div>
+</body>
+</html>
