@@ -19,6 +19,7 @@ namespace ModelValidations.Controllers
             if (ModelState.IsValid)
             {
                 ViewBag.Message = "Student Details saved successfully";
+                ViewBag.Display = "Welcome Students";
                 return View();
             }
             return View(student);
